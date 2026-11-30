@@ -1,10 +1,10 @@
 {
-  "versionCode": 197,
-  "versionName": "1.9.7",
-  "releaseNotes": "FLEX v1.9.7: Smooth jitter-free WebView rendering & persistent tab previews, adaptive buffering-free Live TV without forced high quality or Audio-Only prompts, quick Audio / CC disable controls, and crisp circular flags across TV & Radio.",
-  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v1.9.7/app-release.apk",
-  "sha256": "1317c6dbfb9c06184866df93b79a92c09586ae890df212c96325617b75d38a70",
+  "versionCode": 198,
+  "versionName": "1.9.8",
+  "releaseNotes": "FLEX v1.9.8: OP Liquid Glass Bento Home Hub with inline Web/YouTube search & live weather/media status, full & selected playlist downloads with upfront size estimates and reliable pause/resume, copyable YouTube descriptions, history removal, and Maghreb/Libya/Jordan Live TV upgrades.",
+  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v1.9.8/app-release.apk",
+  "sha256": "f58e510ce1feae8526955f9363dca82b5e5c0a8897f0a6355bc6118bfce05770",
   "minSdk": 24,
-  "apkSizeBytes": 5361358,
-  "signature": "MEYCIQD/NLOJxpBr8k5hewMOjjsWWjXVAtiOT1tYjCS3gYsjoQIhAIoMB4ZsCh/HjKIqxjYUCe1nAC19SROR5cX350hszgiX"
+  "apkSizeBytes": 5491619,
+  "signature": "MEYCIQCKPQvtotQsb5Ptjp2nrnQpdslVY0J7Ru3kKEpU/5RcxAIhAKH2HVJzb3tGcO7SzvtMRVsmWbGXXI4971hHgHf003ZY"
 }
