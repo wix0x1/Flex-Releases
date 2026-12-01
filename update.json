@@ -1,10 +1,10 @@
 {
-  "versionCode": 198,
-  "versionName": "1.9.8",
-  "releaseNotes": "FLEX v1.9.8: OP Liquid Glass Bento Home Hub with inline Web/YouTube search & live weather/media status, full & selected playlist downloads with upfront size estimates and reliable pause/resume, copyable YouTube descriptions, history removal, and Maghreb/Libya/Jordan Live TV upgrades.",
-  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v1.9.8/app-release.apk",
-  "sha256": "f58e510ce1feae8526955f9363dca82b5e5c0a8897f0a6355bc6118bfce05770",
+  "versionCode": 199,
+  "versionName": "1.9.9",
+  "releaseNotes": "FLEX v1.9.9: Browser anti-adblock & JS compatibility fixes, 5s auto-dismissing multi-language page translation & universal file/media download offers, redesigned Arabic Heritage Library (14 classical books first in BOOK), YouTube multi-select playlist downloads & cleaner typography, Music shelf filtering, and Android TV D-pad & updater reliability upgrades.",
+  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v1.9.9/app-release.apk",
+  "sha256": "e62671458237791c52cdfed641c0b5b86f538dbc927c310e6187eb717869c15b",
   "minSdk": 24,
-  "apkSizeBytes": 5491619,
-  "signature": "MEYCIQCKPQvtotQsb5Ptjp2nrnQpdslVY0J7Ru3kKEpU/5RcxAIhAKH2HVJzb3tGcO7SzvtMRVsmWbGXXI4971hHgHf003ZY"
+  "apkSizeBytes": 5556929,
+  "signature": "MEUCICtA06YYwHteEXdYQYFWbKsfUVnVPktFhidtC5R3uGNcAiEA+ifzrBYx7RfAdgcee25jN8gCaBO2cKVUXLxpgs7FXuw="
 }
