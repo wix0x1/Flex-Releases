@@ -1,10 +1,10 @@
 {
-  "versionCode": 199,
-  "versionName": "1.9.9",
-  "releaseNotes": "FLEX v1.9.9: Browser anti-adblock & JS compatibility fixes, 5s auto-dismissing multi-language page translation & universal file/media download offers, redesigned Arabic Heritage Library (14 classical books first in BOOK), YouTube multi-select playlist downloads & cleaner typography, Music shelf filtering, and Android TV D-pad & updater reliability upgrades.",
-  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v1.9.9/app-release.apk",
-  "sha256": "e62671458237791c52cdfed641c0b5b86f538dbc927c310e6187eb717869c15b",
+  "versionCode": 200,
+  "versionName": "2.0.0",
+  "releaseNotes": "FLEX v2.0.0: Automatic & resumable background updates (Pause/Resume with saved progress, reliable installer launch on Infinix/Huawei/itel), redesigned 3D Arabic Books Library with philosophy, Tunisian origins & Khalil Hawi works, larger readable typography, and refined Radio & Settings UI.",
+  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v2.0.0/app-release.apk",
+  "sha256": "b8edcc146c8195df5040b6888e03941c5c97ed0d90ce45ebe506b5b5925dc00d",
   "minSdk": 24,
-  "apkSizeBytes": 5556929,
-  "signature": "MEUCICtA06YYwHteEXdYQYFWbKsfUVnVPktFhidtC5R3uGNcAiEA+ifzrBYx7RfAdgcee25jN8gCaBO2cKVUXLxpgs7FXuw="
+  "apkSizeBytes": 5752760,
+  "signature": "MEUCIQC/GJwSv1DTdn5qLeAL74VcJOEgp8SCk6mn7vj2zJfcYgIgPy1Jo1xkCPDU2kV21TQgAOJJC+ZkMn0prFUYKHieg/g="
 }
