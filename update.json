@@ -1,10 +1,10 @@
 {
-  "versionCode": 200,
-  "versionName": "2.0.0",
-  "releaseNotes": "FLEX v2.0.0: Automatic & resumable background updates (Pause/Resume with saved progress, reliable installer launch on Infinix/Huawei/itel), redesigned 3D Arabic Books Library with philosophy, Tunisian origins & Khalil Hawi works, larger readable typography, and refined Radio & Settings UI.",
-  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v2.0.0/app-release.apk",
-  "sha256": "b8edcc146c8195df5040b6888e03941c5c97ed0d90ce45ebe506b5b5925dc00d",
+  "versionCode": 201,
+  "versionName": "2.0.1",
+  "releaseNotes": "FLEX v2.0.1: Automatic & resumable background updates (Pause/Resume with saved progress, reliable installer launch on Infinix/Huawei/itel), redesigned 3D Arabic Books Library with philosophy, Tunisian origins & Khalil Hawi works, larger readable typography, and refined Radio & Settings UI.",
+  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v2.0.1/app-release.apk",
+  "sha256": "84347ec3cabe4ec3e2ae0e6c64cdd34f8398e72e604b2be6d12bc847fc3a9924",
   "minSdk": 24,
-  "apkSizeBytes": 5752760,
-  "signature": "MEUCIQC/GJwSv1DTdn5qLeAL74VcJOEgp8SCk6mn7vj2zJfcYgIgPy1Jo1xkCPDU2kV21TQgAOJJC+ZkMn0prFUYKHieg/g="
+  "apkSizeBytes": 5752765,
+  "signature": "MEYCIQC7sbhBMfoYkZiwKa6trZZ3/lebzKDA2SvUTN0PpqEVjAIhAPTM/URV1Qr0MMXWUo81ybTRPZgiuh9tYhL1r+e46/iw"
 }
