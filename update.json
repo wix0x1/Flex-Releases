@@ -1,10 +1,10 @@
 {
-  "versionCode": 201,
-  "versionName": "2.0.1",
-  "releaseNotes": "FLEX v2.0.1: Automatic & resumable background updates (Pause/Resume with saved progress, reliable installer launch on Infinix/Huawei/itel), redesigned 3D Arabic Books Library with philosophy, Tunisian origins & Khalil Hawi works, larger readable typography, and refined Radio & Settings UI.",
-  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v2.0.1/app-release.apk",
-  "sha256": "84347ec3cabe4ec3e2ae0e6c64cdd34f8398e72e604b2be6d12bc847fc3a9924",
+  "versionCode": 202,
+  "versionName": "2.1.0",
+  "releaseNotes": "FLEX v2.1.0: Redesigned Obsidian & Liquid Glass UI across FlexHome Bento Grid, Browser, YouTube, Radio, TV Stream, animated Weather, and Arabic Books Library with Alexandria typography and Tunisian Roots (جذور تونس), plus refined Liquid Glass buttons and privacy-first diagnostics.",
+  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v2.1.0/app-release.apk",
+  "sha256": "8bb505595b896e4d10a72bae07f189647ac6974e07af11da4f067ecff248b9fa",
   "minSdk": 24,
-  "apkSizeBytes": 5752765,
-  "signature": "MEYCIQC7sbhBMfoYkZiwKa6trZZ3/lebzKDA2SvUTN0PpqEVjAIhAPTM/URV1Qr0MMXWUo81ybTRPZgiuh9tYhL1r+e46/iw"
+  "apkSizeBytes": 6394815,
+  "signature": "MEUCIHHtdXj+OLO7aJ9afM5tWa5wUmCpiaW/rToNEr1oSNW0AiEAovGXq18CYF+THTVb3kgCP6duHraHvE7Kjb1lNWSKSRE="
 }
