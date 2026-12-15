@@ -1,10 +1,10 @@
 {
-  "versionCode": 203,
-  "versionName": "2.1.1",
-  "releaseNotes": "FLEX v2.1.1: Faster cold startup, redesigned 3D mechanical flip-clock & 5-day weather widget (English, French & Arabic with auto-upgrade for existing widgets), cleaner Liquid Glass buttons, YouTube Library/Downloads & Previous/Next fixes, smooth language switching without crashes, and browser pull-to-refresh cleanup.",
-  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v2.1.1/app-release.apk",
-  "sha256": "9bf5637055137f0260b1ac1089869701d3d73e4766b9986bce5ad507bbb19dc3",
+  "versionCode": 204,
+  "versionName": "2.1.2",
+  "releaseNotes": "FLEX v2.1.2: Faster cold startup, redesigned 3D mechanical flip-clock & 5-day weather widget (English, French & Arabic with auto-upgrade for existing widgets), cleaner Liquid Glass buttons, YouTube Library/Downloads & Previous/Next fixes, smooth language switching without crashes, and browser pull-to-refresh cleanup.",
+  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v2.1.2/app-release.apk",
+  "sha256": "ee103ea45939cd9d6773acdcefeb5f3f86f8785e071454f4c7e8a7aad1c0c6fe",
   "minSdk": 24,
-  "apkSizeBytes": 6905076,
-  "signature": "MEYCIQDTPmFLjvCnIocCSV2ADGxXrMnAdZy4TKO+pD1wedRO3QIhAPXI6TGc4Jf3Drf31/IwkWntDYFas0PtSp0JQI344jiw"
+  "apkSizeBytes": 6912749,
+  "signature": "MEUCIQDNKvvFF1/wLNI64chROeuXIy6RHxBoe3ju+9ecgXxn8QIgGwS7w58svZVXaIzqrnEms3mV1KZuUWoBZmEEh6TgcJo="
 }
