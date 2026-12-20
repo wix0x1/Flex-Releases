@@ -3,8 +3,8 @@
   "versionName": "2.1.5",
   "releaseNotes": "FLEX v2.1.5: Automatic pause & seamless HTTP Range resume when internet drops (zero battery drain when idle), 22 new live-verified TV channels (288 curated total), Via-inspired browser refinements (calm single-line Open Tabs drawer + long-press close menu, unique Tools sheet with Userscripts/Custom Ad Filters/Video Gestures, search shortcuts, Bilingual Translate dialog), eye-comfortable matte splash screen with FLEX wordmark, 129 missing translations added (EN/AR/FR/ES), Backup & Restore, and Huawei/EMUI hardening.",
   "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v2.1.5/app-release.apk",
-  "sha256": "a3d83469dae429bcb24b19147bf3df92832877c16776f503b9adb8c04a23f773",
+  "sha256": "ac48708fa6ba21bd3153d4b00634d9cea1e97598e549d491d867dd0469d83526",
   "minSdk": 24,
-  "apkSizeBytes": 7572571,
-  "signature": "MEUCIC5kduBkN6YY2DyydymJwI8NjrERf2ye6DbrUhFaDJIIAiEAqU0x1jvwTZ0p45jslAKUZAhPSsBzJo5FJbvyPIGeM7w="
+  "apkSizeBytes": 7572574,
+  "signature": "MEYCIQCSANVDGIzcZ/7P5hejh3TGMjkJAhJbt44BX5LKyMp7TwIhALE4cZEf6yKqsJhTJc5LHig6ZX+SnvomSlJ7mWwQQa1d"
 }
