@@ -1,10 +1,10 @@
 {
-  "versionCode": 205,
-  "versionName": "2.1.3",
-  "releaseNotes": "FLEX v2.1.3: Faster cold startup, redesigned 3D mechanical flip-clock & 5-day weather widget (English, French & Arabic with auto-upgrade for existing widgets), cleaner Liquid Glass buttons, YouTube Library/Downloads & Previous/Next fixes, smooth language switching without crashes, and browser pull-to-refresh cleanup.",
-  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v2.1.3/app-release.apk",
-  "sha256": "72ee670ef565c23920a824eb4ca72aa50820be9402bf9551be9cdc39e1aa4525",
+  "versionCode": 207,
+  "versionName": "2.1.5",
+  "releaseNotes": "FLEX v2.1.5: Automatic pause & seamless HTTP Range resume when internet drops (zero battery drain when idle), 22 new live-verified TV channels (288 curated total), Via-inspired browser refinements (calm single-line Open Tabs drawer + long-press close menu, unique Tools sheet with Userscripts/Custom Ad Filters/Video Gestures, search shortcuts, Bilingual Translate dialog), eye-comfortable matte splash screen with FLEX wordmark, 129 missing translations added (EN/AR/FR/ES), Backup & Restore, and Huawei/EMUI hardening.",
+  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v2.1.5/app-release.apk",
+  "sha256": "a3d83469dae429bcb24b19147bf3df92832877c16776f503b9adb8c04a23f773",
   "minSdk": 24,
-  "apkSizeBytes": 6910277,
-  "signature": "MEYCIQCjhieIjALt3KN9IwVZu1OMfU1beSxmZHYHWoBvPQlwtgIhAL+keHuW2YItDFkLAEWAMTu6iMRoy9kSndTyAQNLpVNE"
+  "apkSizeBytes": 7572571,
+  "signature": "MEUCIC5kduBkN6YY2DyydymJwI8NjrERf2ye6DbrUhFaDJIIAiEAqU0x1jvwTZ0p45jslAKUZAhPSsBzJo5FJbvyPIGeM7w="
 }
