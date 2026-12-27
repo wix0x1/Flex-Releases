@@ -1,10 +1,10 @@
 {
-  "versionCode": 208,
-  "versionName": "2.1.6",
-  "releaseNotes": "FLEX v2.1.6: Reliability improvements, browser upgrades, updated weather metrics, and smoother performance.",
-  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v2.1.6/app-release.apk",
-  "sha256": "59f613a4f130c783628db2c9018e19e2f15aa153b8645ac6e83124b3765d3467",
+  "versionCode": 209,
+  "versionName": "2.1.7",
+  "releaseNotes": "FLEX v2.1.7: Reliability improvements, browser upgrades, updated weather metrics, and smoother performance.",
+  "downloadUrl": "https://github.com/wix0x1/Flex-Releases/releases/download/v2.1.7/app-release.apk",
+  "sha256": "b5b329f429a23f3fb02c2af446750bfd255e69a4b23fe4bd32a6bee01c180d7c",
   "minSdk": 24,
-  "apkSizeBytes": 7634804,
-  "signature": "MEYCIQDPVxmUeYR4zg1QgVbYlsDIaaUvcEMHyyq4a4tQuuqTfAIhAPLAikXR5s9Z2N33UcGDta4pmV5rAq7miP9Ky+TLrexA"
+  "apkSizeBytes": 7636709,
+  "signature": "MEUCIGd2VtVrzZ+RwrpnVrhwrep/ArX3V5DvuVqZWhCn1SLbAiEA5n4+xKc9d5HkBG85vYqyq3dlFzVTN5gEpyRMQXjNAb4="
 }
